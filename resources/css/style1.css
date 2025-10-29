@@ -1,0 +1,119 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI";
+    line-height: 1.6;
+}
+
+
+body {
+    background-color: #f0f0f0;
+    color: #333;
+}
+
+
+.navbar {
+    background-color: #111;
+    padding: 15px 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0; 
+}
+
+.navbar li {
+    position: relative;
+}
+
+.navbar li:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    top: 25%;
+    height: 50%;
+    width: 1px;
+    background-color: #555; 
+}
+
+
+.navbar a {
+    text-decoration: none;
+    color: #ccc;
+    font-size: 18px;
+    font-weight: 500;
+    padding: 8px 20px;
+    display: inline-block;
+    transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+    color: white; 
+}
+
+.navbar a.active {
+    color: white;
+    font-weight: bold;
+}
+
+
+.content {
+    background-color: white;
+    max-width: 850px;
+    margin: 50px auto;
+    padding: 60px 80px;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+h2, h3, h4 {
+    color: #111;
+    margin-bottom: 10px;
+}
+
+h2{
+    text-align: center;
+}
+
+
+ul, ol {
+    margin-left: 30px;
+    margin-bottom: 15px;
+}
+
+
+code {
+    background-color: #f3f3f3;
+    padding: 3px 6px;
+    border-radius: 3px;
+}
+
+pre {
+    background-color: #f8f8f8;
+    padding: 10px;
+    border-radius: 5px;
+    overflow-x: auto;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid #aaa;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #222;
+    color: white;
+}
