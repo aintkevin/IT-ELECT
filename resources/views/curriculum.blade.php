@@ -34,7 +34,7 @@
         <h3>Objective</h3>
         <p>To obtain a position as an IT professional where I can apply my technical knowledge, creativity, and problem-solving skills to support organizational goals and continuous learning.</p>
         <br>
-        <h3>Education</h3>
+        <h3>Educatio</h3>
         <ul>
             <li><strong>BS Information Technology</strong> – University of Cebu Lapu - lapu and Mandaue (2023)</li>
             <li><strong>Senior High School (STEM)</strong> – Pajo National High School(2018–2020)</li>
